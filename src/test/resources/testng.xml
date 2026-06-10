@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<suite name="OrangeSuiteHRMSuite" parallel="classes" thread-count="5">
+
+    <listeners>
+        <listener class-name="listeners.TestListener"></listener>
+    </listeners>
+
+    <test name="OrangeHRMTest">
+        <classes>
+            <class name="OrangeHRMTest.LoginPageTest"/>
+            <class name="OrangeHRMTest.HomePageTest"/>
+            <class name="OrangeHRMTest.ApiTest"/>
+        </classes>
+    </test>
+</suite>
