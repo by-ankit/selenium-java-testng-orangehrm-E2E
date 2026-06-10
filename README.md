@@ -1,4 +1,4 @@
-# Selenium Java TestNG OrangeHRM E2E Automation Framework
+# Selenium Java TestNG OrangeHRM Automation Framework
 
 This project is an End-to-End Test Automation Framework for the OrangeHRM application developed using Java, Selenium WebDriver, TestNG, and Maven. The framework follows the Page Object Model (POM) design pattern and includes reporting, logging, data-driven testing, and retry mechanisms.
 
@@ -69,7 +69,7 @@ src
 Clone the repository:
 
 ```bash
-git clone https://github.com/by-ankit/selenium-java-testng-orangehrm-E2E.git
+git clone https://github.com/by-ankit/selenium-java-testng-orangehrm.git
 ```
 
 Navigate to the project:
