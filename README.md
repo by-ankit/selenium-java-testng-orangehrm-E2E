@@ -75,7 +75,7 @@ git clone https://github.com/by-ankit/selenium-java-testng-orangehrm.git
 Navigate to the project:
 
 ```bash
-cd selenium-java-testng-orangehrm-E2E
+cd selenium-java-testng-orangehrm
 ```
 
 Install dependencies:
